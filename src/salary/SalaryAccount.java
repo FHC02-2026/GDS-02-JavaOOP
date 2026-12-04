@@ -1,26 +1,39 @@
 package salary;
 
 public class SalaryAccount {
-    public String owner;
-    public String iban;
-    public String bic;
-    public double balance;
+    private String owner;
+    private String iban;
+    private String bic;
+    private double balance;
 
-    public void init(String owner, String iban, String bic) {
+    public SalaryAccount(String owner, String iban, String bic) {
+        this.owner = owner;
+        this.iban = iban;
+        this.bic = bic;
+
+        // init(owner, iban, bic);
+    }
+
+    public void setOwner(String owner) {
+        System.out.println("Owner changed from " + this.owner + " to " + owner);
+        this.owner = owner;
+    }
+
+    private void init(String owner, String iban, String bic) {
         this.owner = owner;
         this.iban = iban;
         this.bic = bic;
         //this.balance = 0;
     }
 
-    public boolean isValidAmount(double amount) {
+    private boolean isValidAmount(double amount) {
         if (amount > 0)
             return true;
         else
             return false;
     }
 
-    public boolean isValidAmount2(double amount) {
+    private boolean isValidAmount2(double amount) {
         if (amount > 0) {
             return true;
         }
@@ -28,22 +41,22 @@ public class SalaryAccount {
         return false;
     }
 
-    public boolean isValidAmount3(double amount) {
+    private boolean isValidAmount3(double amount) {
         if (amount > 0)
             return true;
 
         return false;
     }
 
-    public boolean isValidAmount4(double amount) {
+    private boolean isValidAmount4(double amount) {
         return amount > 0;
     }
 
-    public boolean isValidAmount5(double amount) {
+    private boolean isValidAmount5(double amount) {
         return amount > 0 ? true : false;
     }
 
-    public boolean isValidAmount6(double amount) {
+    private boolean isValidAmount6(double amount) {
         boolean validAmount = false;
         if (amount > 0)
             validAmount = true;
@@ -51,7 +64,7 @@ public class SalaryAccount {
         return validAmount;
     }
 
-    public boolean hasSufficientFunds(double amount) {
+    private boolean hasSufficientFunds(double amount) {
         if (balance >= amount) {
             return true;
         }
@@ -113,5 +126,15 @@ public class SalaryAccount {
         return balance;
     }
 
+    public String getOwner() {
+        return owner;
+    }
 
+    public String getIban() {
+        return iban;
+    }
+
+    public String getBic() {
+        return bic;
+    }
 }
