@@ -1,3 +1,5 @@
+package oopbasic;
+
 import java.util.Arrays;
 
 public class Notenverwaltung {
@@ -18,7 +20,7 @@ public class Notenverwaltung {
         System.out.println("fachDurchschnitt(notenGDS) = " + fachDurchschnitt(notenGDS));
 
         int indexOfBestStudend = bestePerson(notenGDS, notenMathe, notenBWL);
-        System.out.println("Die beste Person ist: " + namen[indexOfBestStudend]);
+        System.out.println("Die beste oopbasic.Person ist: " + namen[indexOfBestStudend]);
 
         System.out.println("anzahlNichtGenuegend(notenGDS, notenMathe, notenBWL) = " + anzahlNichtGenuegend(notenGDS, notenMathe, notenBWL));
 
@@ -69,9 +71,9 @@ public class Notenverwaltung {
     Implementieren Sie folgende Methoden:
 1. fachDurchschnitt(int[] noten) liefert den Durchschnitt eines Faches über alle
 Personen, z. B. fachDurchschnitt(notenGDS) .
-2. bestePerson(int[] gds, int[] mathe, int[] bwl) liefert den Index der Person
+2. bestePerson(int[] gds, int[] mathe, int[] bwl) liefert den Index der oopbasic.Person
 mit dem besten (= niedrigsten) Durchschnitt. Geben Sie in main den Namen dieser
-Person aus.
+oopbasic.Person aus.
 3. anzahlNichtGenuegend(int[] gds, int[] mathe, int[] bwl) zählt, wie viele
 Fünfer insgesamt vergeben wurden.
      */

@@ -1,3 +1,5 @@
+package oopbasic;
+
 public class BirthDay {
 
     public int year;

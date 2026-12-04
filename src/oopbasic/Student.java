@@ -1,3 +1,5 @@
+package oopbasic;
+
 public class Student {
 
     /* Attribute */

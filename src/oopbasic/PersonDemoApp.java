@@ -1,3 +1,5 @@
+package oopbasic;
+
 public class PersonDemoApp {
 
     static void main() {
@@ -10,7 +12,7 @@ public class PersonDemoApp {
         p1.setBirthDay(1988, 6 , 1);
 
         /*
-        p1.birthDay = new BirthDay();
+        p1.birthDay = new oopbasic.BirthDay();
         p1.birthDay.day = 1;
         p1.birthDay.month = 5;
         p1.birthDay.year = 1990;*/

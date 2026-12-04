@@ -1,9 +1,11 @@
+package oopbasic;
+
 public class DemoStudentApp {
 
     public static void main() {
-        System.out.println("HelloWorld Student");
+        System.out.println("HelloWorld oopbasic.Student");
 
-        Student susi = new Student(); // mit new Student wird ein Objekt der Klasse erzeugt
+        Student susi = new Student(); // mit new oopbasic.Student wird ein Objekt der Klasse erzeugt
         susi.firstName = "Susi"; // .-Operator
         susi.lastName = "Sorglos";
         susi.matrikelNumber = 1001;
