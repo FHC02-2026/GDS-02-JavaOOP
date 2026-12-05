@@ -31,4 +31,15 @@ public class Fraction {
         Fraction newFraction = new Fraction(this.numerator * b2.numerator, denominator * b2.denominator);
         return newFraction;
     }
+
+    public Fraction multiplicate(Fraction b2, Fraction b3) {
+        int new_numerator = this.numerator * b2.numerator * b3.numerator;
+        int new_denominator = denominator * b2.denominator * b3.denominator;
+
+        Fraction newFraction = new Fraction(new_numerator, new_denominator);
+        return newFraction;
+        //return multiplicate(b2).multiplicate(b3);
+    }
+
+
 }

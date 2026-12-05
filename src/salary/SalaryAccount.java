@@ -5,13 +5,24 @@ public class SalaryAccount {
     private String iban;
     private String bic;
     private double balance;
+    private int serialNumber;
+    public static int runningNumber;
 
     public SalaryAccount(String owner, String iban, String bic) {
         this.owner = owner;
         this.iban = iban;
         this.bic = bic;
 
+        runningNumber++;
+        serialNumber = runningNumber;
         // init(owner, iban, bic);
+    }
+
+    public void print() {
+        System.out.println("owner = " + owner);
+        System.out.println("iban = " + iban);
+        System.out.println("bic = " + bic);
+        System.out.println("serialNumber = " + serialNumber);
     }
 
     public void setOwner(String owner) {
@@ -26,11 +37,23 @@ public class SalaryAccount {
         //this.balance = 0;
     }
 
-    private boolean isValidAmount(double amount) {
-        if (amount > 0)
+    private static int VALID_AMOUNT = 100;
+    public static boolean isValidAmount(double amount) {
+
+        if (amount > VALID_AMOUNT)
             return true;
         else
             return false;
+    }
+
+    private boolean hasSufficientFunds(double amount) {
+
+        VALID_AMOUNT = 4;
+
+        if (balance >= amount) {
+            return true;
+        }
+        return false;
     }
 
     private boolean isValidAmount2(double amount) {
@@ -62,13 +85,6 @@ public class SalaryAccount {
             validAmount = true;
 
         return validAmount;
-    }
-
-    private boolean hasSufficientFunds(double amount) {
-        if (balance >= amount) {
-            return true;
-        }
-        return false;
     }
 
     public void deposit(double amount) {
