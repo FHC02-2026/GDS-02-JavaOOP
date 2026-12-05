@@ -22,5 +22,17 @@ public class DemoStackApp {
         System.out.println("stack.pop() leer(-1) = " + stack.pop());
 
 
+        StringStack stringStack = new StringStack(5);
+        stringStack.push("schwer");
+        stringStack.push("nicht");
+        stringStack.push("sind");
+        stringStack.push("Generics");
+
+        System.out.println(stringStack.pop());
+        System.out.println(stringStack.pop());
+        System.out.println(stringStack.pop());
+        System.out.println(stringStack.pop());
+        System.out.println(stringStack.pop());
+
     }
 }
